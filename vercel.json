@@ -1,0 +1,52 @@
+{
+  "rewrites": [
+    {
+      "source": "/default.aspx",
+      "destination": "/default.aspx.html"
+    },
+    {
+      "source": "/NanniesBabysittersCaregiversMothersHelpers.aspx",
+      "destination": "/NanniesBabysittersCaregiversMothersHelpers.aspx.html"
+    },
+    {
+      "source": "/aboutus.aspx",
+      "destination": "/aboutus.aspx.html"
+    },
+    {
+      "source": "/LiveinNannies.aspx",
+      "destination": "/LiveinNannies.aspx.html"
+    },
+    {
+      "source": "/NannyServicesToronto.aspx",
+      "destination": "/NannyServicesToronto.aspx.html"
+    },
+    {
+      "source": "/ParttimeNanniesTorontoOntario.aspx",
+      "destination": "/ParttimeNanniesTorontoOntario.aspx.html"
+    },
+    {
+      "source": "/ElderlyCaregivers.aspx",
+      "destination": "/ElderlyCaregivers.aspx.html"
+    },
+    {
+      "source": "/SpecialNeedsNanniesinToronto.aspx",
+      "destination": "/SpecialNeedsNanniesinToronto.aspx.html"
+    },
+    {
+      "source": "/RussianNannies.aspx",
+      "destination": "/RussianNannies.aspx.html"
+    },
+    {
+      "source": "/FilipinoNannyToronto.aspx",
+      "destination": "/FilipinoNannyToronto.aspx.html"
+    },
+    {
+      "source": "/sitemap.aspx",
+      "destination": "/sitemap.aspx.html"
+    },
+    {
+      "source": "/contactus.aspx",
+      "destination": "/contactus.aspx.html"
+    }
+  ]
+}
